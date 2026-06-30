@@ -1,23 +1,23 @@
-# 🏠 Home Genie - Service Assistant
+#  Home Genie - Service Assistant
 
-## 📌 Overview
+##  Overview
 
 Home Genie is a Java-based console application designed to provide a single platform for accessing multiple daily-life services.
 
 It helps users explore and connect with services across different domains like:
 
-- 🍔 Food
-- 👗 Apparel
-- 🚗 Transportation
-- 🏠 Household Services
+-  Food
+-  Apparel
+-  Transportation
+-  Household Services
 
 The project focuses on applying Object-Oriented Programming concepts to build a modular and user-friendly service assistant.
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🍔 Food Services
+###  Food Services
 - Food category selection
 - Multiple cuisines
 - Restaurant ordering links
@@ -25,7 +25,7 @@ The project focuses on applying Object-Oriented Programming concepts to build a 
 - Restaurant reservation support
 
 
-### 👗 Apparel Services
+###  Apparel Services
 - Men's and Women's fashion categories
 - Sports wear
 - Formal wear
@@ -34,7 +34,7 @@ The project focuses on applying Object-Oriented Programming concepts to build a 
 - Brand recommendations
 
 
-### 🚗 Transportation Services
+###  Transportation Services
 - Personal transport assistance
 - Goods transport support
 - Local transport options
@@ -42,7 +42,7 @@ The project focuses on applying Object-Oriented Programming concepts to build a 
 - Delivery services
 
 
-### 🏠 Household Services
+###  Household Services
 - Home maintenance services
 - Appliance repair assistance
 - Personal care services
@@ -51,7 +51,7 @@ The project focuses on applying Object-Oriented Programming concepts to build a 
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Java
 - Object-Oriented Programming
@@ -62,7 +62,7 @@ The project focuses on applying Object-Oriented Programming concepts to build a 
 
 ---
 
-## 🧠 OOP Concepts Implemented
+##  OOP Concepts Implemented
 
 ### 1. Inheritance
 Used for creating specialized classes from common parent classes.
